@@ -1,0 +1,71 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.heading {
+    text-align: center;
+    padding: 50px;
+    background-color: bisque;
+    color: cadetblue;
+}
+
+.count  {
+    padding: 40px;
+    font-size: 20px;
+    color: #111827;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.add-sub {
+    padding-bottom: 30px;
+    display: flex;
+    gap: 10px;
+}
+
+.input-label {
+    padding-bottom: 30px;
+}
+
+.add {
+    padding: 5px;
+    width: 35px;
+    font-size: 15px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.sub {
+    padding: 5px;
+    width: 35px;
+    font-size: 15px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.reset {
+    padding: 10px;
+    font-size: 15px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.input-section {
+    width: 60px;
+    height: 20px;
+}
+
+input {
+    color: #000;
+}
